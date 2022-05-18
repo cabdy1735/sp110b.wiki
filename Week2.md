@@ -22,4 +22,5 @@ int main() {
 ## malloc bug
 + 因為malloc 分配多了,容易造成記憶體縫隙過多，讓分配速度變慢,且容易造成malloc失敗狀況
 
-+ 
++ 會發現像字串複製strcpy(a,b這樣的函數,是沒有用到malloc的。
+##修改
