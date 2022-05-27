@@ -57,6 +57,7 @@ BIG5 128(0~127)*255(B2)
 <img src="https://github.com/cabdy1735/sp110b/blob/master/w2_picture/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202022-05-27%20155921.jpg" width="70%" height="70%" />
 
 # 組合語言
+## 編譯器
 <img src="https://github.com/cabdy1735/sp110b/blob/master/w2_picture/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202022-05-27%20160211.jpg" width="70%" height="70%" />
 <img src="https://github.com/cabdy1735/sp110b/blob/master/w2_picture/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202022-05-27%20160346.jpg" width="70%" height="70%" />
 <img src="https://github.com/cabdy1735/sp110b/blob/master/w2_picture/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202022-05-27%20160449.jpg" width="70%" height="70%" />
@@ -65,3 +66,5 @@ BIG5 128(0~127)*255(B2)
 
 >int main(void)
 是符合編譯器規格的
+## 優化
+<img src="https://github.com/cabdy1735/sp110b/blob/master/w2_picture/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202022-05-27%20162900.jpg" width="70%" height="70%" />
