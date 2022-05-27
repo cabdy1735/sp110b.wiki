@@ -1,4 +1,5 @@
 # C
+[[用十分鐘瞭解《如何避免寫出悲劇的 C 語言》](https://www.slideshare.net/ccckmit/c-58955508)](https://www.slideshare.net/ccckmit/c-58955508)
 ```
 #include <stdio.h>
 #include <stdlib.h>
