@@ -6,4 +6,4 @@
 - git + bash
 - msys2
 ## WSL
-[WSL](https://docs.microsoft.com/zh-tw/windows/wsl/install)
+[install](https://docs.microsoft.com/zh-tw/windows/wsl/install)
