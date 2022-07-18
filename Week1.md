@@ -7,3 +7,13 @@
 - msys2
 ## WSL
 [install](https://docs.microsoft.com/zh-tw/windows/wsl/install)
+# 編譯器
+* GCC
+* LLVM(蘋果系統)
+
+## gcc 指令
+> gcc sum.c -o sum
+產生sum.exe
+>./sum
+執行sum.exe
+
