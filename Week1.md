@@ -3,5 +3,5 @@
 Visual Studio Code
 
 
-<img src="https://avatars.githubusercontent.com/u/6759993?s=200&v=4" width="3%" height="3%" />
+<img src="https://avatars.githubusercontent.com/u/6759993?s=200&v=4" width="5%" height="5%" />
 [Msys2](https://www.msys2.org/)
