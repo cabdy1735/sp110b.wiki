@@ -13,7 +13,9 @@
 
 ## gcc 指令
 > gcc sum.c -o sum
+
 產生sum.exe
->./sum
+> ./sum
+
 執行sum.exe
 
