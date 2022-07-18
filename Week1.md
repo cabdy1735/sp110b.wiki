@@ -1,3 +1,9 @@
 [直播](https://www.youtube.com/watch?v=uscqVUP-9uM)
 # 安裝
-[各版本安裝教學](https://gitlab.com/ccc110/sp/-/tree/master/00-sp)
+## [各版本安裝教學](https://gitlab.com/ccc110/sp/-/tree/master/00-sp)
+- CodeBlocks
+- Visual Studio Code (vscode)
+- git + bash
+- msys2
+## WSL
+[WSL](https://docs.microsoft.com/zh-tw/windows/wsl/install)
