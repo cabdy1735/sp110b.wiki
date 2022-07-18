@@ -3,4 +3,4 @@
 Visual Studio Code
 
 
-<img src="https://avatars.githubusercontent.com/u/6759993?s=200&v=4" width="5%" height="5%" />[Msys2](https://www.msys2.org/)
+<img src="https://avatars.githubusercontent.com/u/6759993?s=200&v=4" width="5%" height="5%" />[Msys2 MinGW](https://www.msys2.org/)
